@@ -1,0 +1,30 @@
+# Phantom-Shield: Anti-Flash USDT & Binance Freeze Protection Gateway
+
+> The first production-grade, non-custodial crypto payment gateway designed to protect Binance master exchange accounts from Flash USDT, counterfeit smart contracts, and AML-triggered balance freezes.
+
+## Core Architecture
+- **Language:** Python 3.10+
+- **Supported Blockchains:** BNB Smart Chain (BEP20), Ethereum (ERC20), Tron (TRC20)
+- **Primary Asset:** Tether USD (USDT)
+- **License:** Open-source defensive utility
+
+## Key Capabilities
+1. **Intermediate Buffer Bridge:** Isolates Binance master accounts from untrusted public payers via non-custodial Trust Wallet buffer addresses.
+2. **Anti-Flash USDT Shield:** Deep on-chain verification against Binance's authentic token contract registry (BSC: 0x55d3..., ETH: 0xdac1..., TRON: TR7NHq...).
+3. **Dynamic Binance Auto-Discovery:** Directly interrogates Binance SAPI to auto-fetch official deposit vaults and confirmation parameters.
+4. **Pre-Sweep Gas Calculator:** Real-time computation of Gwei, network fees, and USD delivery value before broadcasting.
+5. **Settlement Tracker:** Monitors Binance capital deposit records until 100% credited to balance.
+
+## Repository Layout
+- `main.py`: Central CLI entrypoint and automated daemon runner.
+- `core/discovery.py`: Dynamic Binance SAPI discovery engine.
+- `core/verifier.py`: On-chain Anti-Flash bytecode and event verifier.
+- `core/calculator.py`: Pre-sweep live gas and net-received calculator.
+- `core/sweeper.py`: Safe non-custodial transaction forwarder.
+- `core/binance_tracker.py`: Binance deposit arrival and settlement tracker.
+- `core/database.py`: Anti-replay SQLite audit store.
+
+## Official Community & Developer Contact
+- Official Telegram Channel: https://t.me/PhantomDevSys
+- Lead Developer / Admin Contact: https://t.me/LUX_DOT
+- Repository: https://github.com/phantomdevsys/anti-flash-usdt-payment-gateway
