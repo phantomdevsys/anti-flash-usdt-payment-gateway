@@ -1,0 +1,24 @@
+# Environment & Secrets (NEVER COMMIT)
+.env
+
+# Local Databases
+*.db
+*.sqlite3
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# OS Artifacts
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Backups
+*_backup.png

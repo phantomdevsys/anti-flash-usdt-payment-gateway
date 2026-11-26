@@ -1,0 +1,14 @@
+services:
+  gateway:
+    build: .
+    container_name: phantom-shield-gateway
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./bridge_gateway.db:/app/bridge_gateway.db
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
